@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="stripe-publishable-key" content="pk_test_XXXXXXXXXXXXXXXXXXXX" />
+  <title>zGames | PS5 Highlights</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo" aria-label="zGames logo">
+      <span class="logo-icon">z</span>
+      <span class="logo-text">games</span>
+    </div>
+    <nav class="tabs" aria-label="Content tabs" role="tablist">
+      <button class="tab active" role="tab" aria-selected="true" aria-controls="picks" data-target="picks">Top Picks</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="deals" data-target="deals">Deals</button>
+    </nav>
+  </header>
+
+  <main>
+    <section
+      id="picks"
+      class="tab-panel active"
+      aria-label="Top picks of the week"
+      role="tabpanel"
+      aria-hidden="false"
+      tabindex="0"
+    >
+      <div class="section-header">
+        <p class="eyebrow">Curated for PS5</p>
+        <h1>Top Picks of the Week</h1>
+        <p class="lede">Stay ahead with the games everyone is talking about right now.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="badge">New</div>
+          <h2>Horizon Forbidden West</h2>
+          <p class="meta">Action RPG · Guerrilla Games</p>
+          <p>Chase storms, face colossal machines, and explore vibrant frontiers with Aloy in this visual showpiece.</p>
+          <p class="highlight">97% player satisfaction</p>
+        </article>
+        <article class="card">
+          <div class="badge">Editor’s Pick</div>
+          <h2>Marvel’s Spider-Man 2</h2>
+          <p class="meta">Adventure · Insomniac Games</p>
+          <p>Swing through an expanded New York, master new symbiote abilities, and team up for high-velocity action.</p>
+          <p class="highlight">Dual protagonists · Ray-tracing performance mode</p>
+        </article>
+        <article class="card">
+          <div class="badge">Co-op</div>
+          <h2>Helldivers 2</h2>
+          <p class="meta">Co-op Shooter · Arrowhead</p>
+          <p>Drop into chaotic missions with friends, coordinate stratagems, and spread managed democracy across the galaxy.</p>
+          <p class="highlight">Best with a squad</p>
+        </article>
+        <article class="card">
+          <div class="badge">Indie Gem</div>
+          <h2>Sea of Stars</h2>
+          <p class="meta">Turn-based RPG · Sabotage Studio</p>
+          <p>Charming pixel art, tight combat, and a soaring soundtrack make this a love letter to classic RPGs.</p>
+          <p class="highlight">Great on the DualSense speaker</p>
+        </article>
+      </div>
+    </section>
+
+    <section
+      id="deals"
+      class="tab-panel"
+      aria-label="Deals and discounts"
+      role="tabpanel"
+      aria-hidden="true"
+      tabindex="0"
+    >
+      <div class="section-header">
+        <p class="eyebrow">Limited Time Savings</p>
+        <h1>Deals</h1>
+        <p class="lede">Grab these PS5 bargains before they expire.</p>
+      </div>
+      <div class="deals-list">
+        <article class="deal">
+          <div>
+            <h2>God of War Ragnarök</h2>
+            <p class="meta">Action Adventure · Santa Monica Studio</p>
+            <p>Brutal combat, unforgettable realms, and a heartfelt story of gods and family.</p>
+          </div>
+          <div class="price">
+            <span class="discount">-30%</span>
+            <div>
+              <div class="old-price">$69.99</div>
+              <div class="new-price">$48.99</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="deal">
+          <div>
+            <h2>Returnal</h2>
+            <p class="meta">Rogue-lite Shooter · Housemarque</p>
+            <p>Survive a shape-shifting alien world with dazzling particle effects and adaptive triggers.</p>
+          </div>
+          <div class="price">
+            <span class="discount">-40%</span>
+            <div>
+              <div class="old-price">$69.99</div>
+              <div class="new-price">$41.99</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="deal">
+          <div>
+            <h2>Resident Evil 4</h2>
+            <p class="meta">Survival Horror · Capcom</p>
+            <p>Remade and reimagined with modern controls, DualSense haptics, and tense, cinematic pacing.</p>
+          </div>
+          <div class="price">
+            <span class="discount">-25%</span>
+            <div>
+              <div class="old-price">$59.99</div>
+              <div class="new-price">$44.99</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="deal">
+          <div>
+            <h2>Ghost of Tsushima Director’s Cut</h2>
+            <p class="meta">Open World · Sucker Punch</p>
+            <p>Ride across Iki Island, duel with precision combat, and enjoy crisp performance on PS5.</p>
+          </div>
+          <div class="price">
+            <span class="discount">-35%</span>
+            <div>
+              <div class="old-price">$69.99</div>
+              <div class="new-price">$45.49</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="checkout" aria-label="Checkout with Stripe">
+      <div class="section-header">
+        <p class="eyebrow">Secure payments</p>
+        <h1>Pay with card via Stripe</h1>
+        <p class="lede">
+          Choose a title, complete checkout with credit or debit card, and get your digital copy.
+          Use Stripe test cards while validating flows.
+        </p>
+      </div>
+
+      <form class="checkout-form" id="checkout-form">
+        <div class="field">
+          <label for="product">Game</label>
+          <select id="product" name="product">
+            <option value="horizon">Horizon Forbidden West — $69.99</option>
+            <option value="spiderman2">Marvel's Spider-Man 2 — $69.99</option>
+            <option value="helldivers2">Helldivers 2 — $39.99</option>
+            <option value="seaofstars">Sea of Stars — $34.99</option>
+            <option value="gowr">God of War Ragnarök — $48.99</option>
+            <option value="returnal">Returnal — $41.99</option>
+            <option value="re4">Resident Evil 4 — $44.99</option>
+            <option value="gotdc">Ghost of Tsushima Director's Cut — $45.49</option>
+          </select>
+        </div>
+
+        <div class="field inline">
+          <label for="quantity">Quantity</label>
+          <input id="quantity" name="quantity" type="number" min="1" value="1" inputmode="numeric" />
+        </div>
+
+        <div class="checkout-actions">
+          <button type="submit" class="primary">Pay with card</button>
+          <p class="small">Payment is handled by Stripe. You will be redirected to a secure checkout page.</p>
+          <p class="small">For testing, use card number <strong>4242 4242 4242 4242</strong> with any future expiry and CVC.</p>
+        </div>
+
+        <p class="status" role="status" aria-live="polite" id="checkout-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for PlayStation fans. Follow zGames for fresh picks and savings.</p>
+  </footer>
+
+  <script src="https://js.stripe.com/v3"></script>
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('.tab-panel');
+
+    function activateTab(targetId) {
+      tabs.forEach((button) => {
+        const isActive = button.getAttribute('data-target') === targetId;
+        button.classList.toggle('active', isActive);
+        button.setAttribute('aria-selected', String(isActive));
+        button.setAttribute('tabindex', isActive ? '0' : '-1');
+      });
+
+      panels.forEach((panel) => {
+        const isTarget = panel.id === targetId;
+        panel.classList.toggle('active', isTarget);
+        panel.setAttribute('aria-hidden', String(!isTarget));
+      });
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activateTab(tab.getAttribute('data-target'));
+      });
+
+      tab.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          activateTab(tab.getAttribute('data-target'));
+        }
+      });
+    });
+
+    const defaultTab = document.querySelector('.tab.active');
+    if (defaultTab) {
+      activateTab(defaultTab.getAttribute('data-target'));
+    }
+
+    const publishableKey =
+      document.querySelector('meta[name="stripe-publishable-key"]')?.content || 'pk_test_XXXXXXXXXXXXXXXXXXXX';
+    const checkoutForm = document.getElementById('checkout-form');
+    const statusEl = document.getElementById('checkout-status');
+    const hasPublishableKey = publishableKey && !publishableKey.includes('XXXX');
+    const stripe = hasPublishableKey ? Stripe(publishableKey) : null;
+
+    const productAmounts = {
+      horizon: 6999,
+      spiderman2: 6999,
+      helldivers2: 3999,
+      seaofstars: 3499,
+      gowr: 4899,
+      returnal: 4199,
+      re4: 4499,
+      gotdc: 4549
+    };
+
+    checkoutForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+
+      if (!stripe) {
+        statusEl.textContent = 'Add your Stripe publishable key to enable checkout.';
+        return;
+      }
+
+      statusEl.textContent = 'Creating secure checkout session...';
+
+      const productId = checkoutForm.product.value;
+      const quantity = Math.max(1, parseInt(checkoutForm.quantity.value, 10) || 1);
+
+      if (!productAmounts[productId]) {
+        statusEl.textContent = 'Choose a valid game to continue.';
+        return;
+      }
+
+      try {
+        const response = await fetch('/create-checkout-session', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ productId, quantity })
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          throw new Error(data.error || 'Unable to start checkout.');
+        }
+
+        statusEl.textContent = 'Redirecting to Stripe...';
+        const { error } = await stripe.redirectToCheckout({ sessionId: data.id });
+
+        if (error) {
+          statusEl.textContent = error.message;
+        }
+      } catch (error) {
+        statusEl.textContent = error.message;
+      }
+    });
+  </script>
+</body>
+</html>
